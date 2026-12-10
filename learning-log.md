@@ -24,3 +24,21 @@
 - start with Day 1
 
 ---
+## 📅 2026-12-09
+
+**What I worked on:**
+- Created a name card using two methods, one with spaces and the other using new line and tab characters
+-created a program to print stars using spaces and tab line and new line characters
+  
+
+**What I learned:**
+- How to print something in python
+
+**What I struggled with:**
+- doing the git push was a little tricky, used AI's help for this
+
+**Questions for my mentor:**
+- None
+
+**Next steps:**
+- continue with Day2
